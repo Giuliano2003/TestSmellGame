@@ -31,6 +31,10 @@
       "type": "learning"
     },
     {
+      "id" : "NewEagerTest",
+      "type" :"learning"
+    },
+    {
       "id": "Test Smells (pt. 3) - Quiz",
       "type": "check-smell"
     }

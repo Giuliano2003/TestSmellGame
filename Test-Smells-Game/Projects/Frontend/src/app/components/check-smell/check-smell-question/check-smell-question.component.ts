@@ -12,6 +12,7 @@ export class CheckSmellQuestionComponent {
   @Input() editable: boolean = true;
   @Input() progressBarMode: ProgressBarMode = "determinate";
   @Input() imageSrc: string | undefined = undefined;
+  @Input() questionTitle: string = '';
 
   @ViewChild('editorComponent') editorComponent: any;
 }

@@ -112,6 +112,28 @@
             "isCorrect": false
           }
         ]
+      },
+      {
+        "questionTitle": "Is there a test smell present in the following code?",
+        "questionCode": "import org.junit.Test;\nimport static org.junit.Assert.*;\n\npublic class OrderTest {\n    @Test\n    public void becomesPaid_afterPay() {\n        Order o = new Order();\n        o.pay();\n        assertEquals(\"PAID\", o.getStatus());\n    }\n}\n",
+        "answers": [
+          {
+            "answerText": "Magic String Test",
+            "isCorrect": true
+          },
+          {
+            "answerText": "Duplicate Assert",
+            "isCorrect": false
+          },
+          {
+            "answerText": "General Fixture",
+            "isCorrect": false
+          },
+          {
+            "answerText": "Default Test",
+            "isCorrect": false
+          }
+        ]
       }
     ]
   },

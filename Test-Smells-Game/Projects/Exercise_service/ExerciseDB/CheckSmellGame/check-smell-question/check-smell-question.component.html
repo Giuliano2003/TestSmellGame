@@ -1,0 +1,4 @@
+<h2 *ngIf="questionTitle; else defaultTitle">{{ questionTitle }}</h2>
+<ng-template #defaultTitle>
+  <h2>Che tipo di smell è presente in questo test?</h2>
+</ng-template>

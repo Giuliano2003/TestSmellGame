@@ -72,6 +72,28 @@
             "isCorrect": false
           }
         ]
+      },
+      {
+        "questionTitle": "Is there a test smell present in the following code?",
+        "questionCode": "@Test\npublic void testAccessors() throws Exception {\n    final String uri = \"http://localhost:80\";\n    final String proxyHost = \"foo\";\n    final int proxyPort = 1030;\n    final String proxyUser = \"bar\";\n    final String proxyPassword = \"fly\";\n    final SSLProperties ssl = new SSLProperties();\n    HTTPRequestInfo info = populate(uri, proxyHost,proxyPort, proxyUser,proxyPassword, ssl); \n    assertEquals(uri, info.getURI().toString());\n    assertEquals(proxyHost, info.getProxyHost());\n    assertEquals(proxyPort, info.getProxyPort());\n    assertEquals(proxyUser, info.getProxyUser());\n    assertEquals(proxyPassword,info.getProxyPassword());\n    assertEquals(ssl, info.getSSLProperties());\n}",
+        "answers": [
+          {
+            "answerText": "New Eager Test",
+            "isCorrect": false
+          },
+          {
+            "answerText": "Sensitive Equality",
+            "isCorrect": false
+          },
+          {
+            "answerText" : "Eager Test",
+            "isCorrect" : false
+          },
+          {
+            "answerText" : "No Smell",
+            "isCorrect" : true
+          }
+        ]
       }
     ]
   },

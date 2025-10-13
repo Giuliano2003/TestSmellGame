@@ -38,6 +38,12 @@ export class CheckSmellService {
       this.exerciseConfiguration = data;
       this.questions = data.checkGameConfiguration.questions;
 
+      // Stampa la lista delle domande e i titoli per debug
+      console.log('Loaded questions:', this.questions);
+      this.questions.forEach((q, idx) => {
+        console.log(`Question ${idx} title:`, q.questionTitle);
+      });
+
       this.config = await firstValueFrom(this.exerciseService.getToolConfig());
       return undefined;
     } catch (error) {

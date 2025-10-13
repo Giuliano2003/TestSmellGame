@@ -1,0 +1,6 @@
+{
+  "learningId": "NewEagerTest",
+  "title": "New Eager Test",
+  "content": "This is a new heuristic for the Eager Test smell. We implemented this new heuristic because the previous one was too generic and based on multiple, often conflicting interpretations, which led to ambiguity. The new Eager Test occurs when a test method verifies too many aspects of the class under test (CUT), resulting in complex and hard-to-maintain test cases. In particular, the definition is based on analyzing what a method does (represented by its outcome(s)) and what is actually verified by the assertion statements. The outcome(s) of a method call can be either the return value/object(s) and/or the state change of an object caused by that method call. Detection: A test case is not considered an Eager Test when all of its assertions assess the outcome(s) of a single method call of the class under test (CUT)." , 
+  "external_reference": "https://www.sciencedirect.com/science/article/pii/S0164121225001062?ref=cra_js_challenge&fr=RR-1"
+}

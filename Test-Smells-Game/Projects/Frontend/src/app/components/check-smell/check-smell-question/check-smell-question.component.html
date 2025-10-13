@@ -3,7 +3,10 @@
     {{editorHeader}}
   </div>
   <div class="card-body">
-    <h2>{{ 'Which is the smell present in the following method?' | translate }}</h2>
+    <h2 *ngIf="questionTitle; else defaultTitle">{{ questionTitle }}</h2>
+    <ng-template #defaultTitle>
+      <h2>Che tipo di smell è presente in questo test?</h2>
+    </ng-template>
     <div [ngClass]="{'column-container': imageSrc !== undefined, '': imageSrc === undefined}">
       <app-codeeditor #editorComponent [injectedCode]="injectedCode" [editable]="editable"></app-codeeditor>
       <img *ngIf="imageSrc!=undefined" class="knight-image" src="{{ imageSrc }}" alt="Exercise" />

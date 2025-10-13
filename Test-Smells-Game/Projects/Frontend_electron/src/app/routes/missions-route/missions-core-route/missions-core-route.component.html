@@ -88,7 +88,8 @@
                                       [editorHeader]="'Step '+currentStep"
                                       [injectedCode]="checkSmellService.questions[checkSmellService.actualQuestionNumber].questionCode"
                                       [imageSrc]="'assets/images/mission_checksmell_exercise.png'"
-                                      [editable]="false">
+                                      [editable]="false"
+                                      [questionTitle]="checkSmellService.questions[checkSmellService.actualQuestionNumber].questionTitle">
             </app-check-smell-question>
 
             <app-check-smell-answer-list [questionAnswers]="checkSmellService.questions[checkSmellService.actualQuestionNumber].answers">
